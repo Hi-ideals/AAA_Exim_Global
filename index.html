@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AAA EXIM is an Engineering Company – The company is mainly engaged in setting up of Pharmaceuticals Industries</title>
+  
+  <!-- FontAwesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Custom CSS stylesheet -->
+  <link rel="stylesheet" href="./style.css">
+  
+  <!-- Content Configuration and Layout Script -->
+  <script>window.assetPath = '';</script>
+  <script src="./content.js"></script>
+  <script src="./js/layout.js"></script>
+</head>
+<body class="home">
+
+  <!-- Header Section Injected dynamically -->
+  <div id="header-placeholder"></div>
+
+  <!-- Homepage Slider Section -->
+  <div class="slider-main relative">
+    <!-- Slides container -->
+    <div id="slides-container" class="w-full h-full relative"></div>
+    
+    <!-- Slider Navigation Arrows -->
+    <div class="slider-arrow slider-arrow-prev" id="slide-prev-btn">
+      <i class="fa fa-angle-left"></i>
+    </div>
+    <div class="slider-arrow slider-arrow-next" id="slide-next-btn">
+      <i class="fa fa-angle-right"></i>
+    </div>
+  </div>
+
+  <!-- Who We Are Snippet Section -->
+  <section id="wraptwo">
+    <div class="container mx-auto">
+      <div class="wrap_one">
+        <h6 class="smalltitle" id="home-who-smalltitle"></h6>
+        <h2 class="welcometitle" id="home-who-title"></h2>
+        <div class="wrap_one_content leading-relaxed" id="home-who-text"></div>
+        <a class="morebutton" id="home-who-btn" href=""></a>
+      </div>
+      <div class="clear"></div>
+    </div>
+  </section>
+
+  <!-- Products Grid Section -->
+  <section id="wrapOne">
+    <div class="container mx-auto">
+      <h2 class="section_title" id="home-products-title"></h2>
+      <div class="one_four_page-wrap" id="home-products-grid">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Pharmaceutical Columns (Interactive) -->
+  <section class="py-12 bg-white">
+    <div class="container mx-auto px-4">
+      
+      <!-- Main Title -->
+      <div class="mb-6 border-b-2 border-[#cddc39] pb-3">
+        <h2 class="text-[22px] font-bold text-[#444] uppercase" id="home-categories-main-title">AAA EXIM GLOBAL PHARMA EQUIPMENTS</h2>
+      </div>
+
+      <!-- Content Card -->
+      <div class="bg-white rounded-2xl border border-gray-200 shadow-[0_4px_15px_rgba(0,0,0,0.05)] p-8 md:p-10 flex flex-col lg:flex-row gap-12">
+        
+        <!-- Column 1: Products & Packaging Materials -->
+        <div class="flex-1 flex flex-col space-y-10 slide-in-left-on-load">
+          <div>
+            <h2 class="text-[20px] font-bold text-[#1b4e9b] mb-4" id="col1-pharma-title"></h2>
+            <ul class="space-y-2" id="col1-pharma-list">
+              <!-- Rendered dynamically -->
+            </ul>
+          </div>
+          
+          <div>
+            <h2 class="text-[20px] font-bold text-[#1b4e9b] mb-4" id="col1-pack-title"></h2>
+            <ul class="space-y-2 mb-6" id="col1-pack-list">
+              <!-- Rendered dynamically -->
+            </ul>
+            <div>
+              <img id="col1-pack-img" src="" alt="Packaging Foil" class="w-full max-w-[400px] h-auto object-contain" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2: Pharmaceutical Machines Interactive Hover list -->
+        <div class="flex-1 flex flex-col slide-in-right-on-load">
+          <div>
+            <h2 class="text-[20px] font-bold text-[#1b4e9b] mb-4" id="col3-machines-title"></h2>
+            <div class="space-y-2 text-[#555] font-medium" id="col3-machines-list">
+              <!-- Rendered dynamically -->
+            </div>
+          </div>
+          
+          <!-- Live Display Area for Selected Machine Image -->
+          <div class="mt-8 flex items-center justify-start min-h-[300px] relative">
+            <div id="machine-img-wrapper" class="w-full h-full flex items-center justify-start">
+              <!-- Dynamically swaps based on list hover -->
+              <img id="active-machine-img" src="" alt="Machine Preview" class="max-w-[450px] max-h-[350px] object-contain transition-all duration-300 ease-in-out" />
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Client Logo Ticker Section -->
+  <section class="ticker-wrap border-t border-b border-gray-200 py-10 bg-white">
+    <div class="container mx-auto mb-6">
+      <h2 class="section_title text-center" id="home-client-title"></h2>
+    </div>
+    <div class="ticker" id="client-ticker">
+      <!-- Generated twice dynamically for seamless loop scrolling -->
+    </div>
+  </section>
+
+  <!-- Footer Section Injected dynamically -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Page Logic Execution Script -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const content = window.siteContent;
+      if (!content) return;
+      
+      const home = content.pages.home;
+
+      // 1. Populate Who We Are Snippet
+      document.getElementById("home-who-smalltitle").innerText = home.whoWeAreSnippet.smalltitle;
+      document.getElementById("home-who-title").innerHTML = home.whoWeAreSnippet.title.replace("Who We Are", "Who <span>We Are</span>");
+      document.getElementById("home-who-text").innerText = home.whoWeAreSnippet.text;
+      
+      const whoBtn = document.getElementById("home-who-btn");
+      whoBtn.innerText = home.whoWeAreSnippet.buttonText;
+      whoBtn.href = home.whoWeAreSnippet.buttonUrl + "index.html";
+
+      // 2. Populate Products Grid
+      document.getElementById("home-products-title").innerHTML = home.productsGridTitle.replace("Products", "<span>Products</span>");
+      const gridContainer = document.getElementById("home-products-grid");
+      home.productsGrid.forEach((prod, idx) => {
+        gridContainer.innerHTML += `
+          <div class="one_four_page eight_column animate-fade-in-up" style="animation-delay: ${idx * 150}ms;">
+            <a href="${prod.url}index.html">
+              <img src="${prod.image}" alt="${prod.title}" />
+              <div class="one_four_page_content">
+                <h3>${prod.title}</h3>
+              </div>
+            </a>
+          </div>
+        `;
+      });
+
+      // 3. Populate Column 1 Lists
+      const cats = home.categories;
+      
+      const mainTitleEl = document.getElementById("home-categories-main-title");
+      if (mainTitleEl) {
+        mainTitleEl.innerText = home.categoriesTitle;
+      }
+
+      document.getElementById("col1-pharma-title").innerText = cats.pharmaProducts.title;
+      const pharmaList = document.getElementById("col1-pharma-list");
+      cats.pharmaProducts.list.forEach(item => {
+        pharmaList.innerHTML += `
+          <li class="flex items-start space-x-2 py-0.5">
+            <i class="fa fa-caret-right text-[#8dc63f] mt-1 text-[17px]"></i>
+            <span class="text-[#555] font-bold text-[17px]">${item}</span>
+          </li>
+        `;
+      });
+
+      document.getElementById("col1-pack-title").innerText = cats.packagingMaterials.title;
+      const packList = document.getElementById("col1-pack-list");
+      cats.packagingMaterials.list.forEach(item => {
+        packList.innerHTML += `
+          <li class="flex items-start space-x-2 py-0.5">
+            <i class="fa fa-caret-right text-[#8dc63f] mt-1 text-[17px]"></i>
+            <span class="text-[#555] font-bold text-[17px]">${item}</span>
+          </li>
+        `;
+      });
+      document.getElementById("col1-pack-img").src = cats.packagingMaterials.image;
+
+      // 5. Populate Column 3 Machines List & Interactive Hover
+      document.getElementById("col3-machines-title").innerText = cats.machines.title;
+      const machinesList = document.getElementById("col3-machines-list");
+      const activeMachineImg = document.getElementById("active-machine-img");
+
+      cats.machines.list.forEach((mach, idx) => {
+        machinesList.innerHTML += `
+          <div class="machine-item cursor-pointer py-[4px] transition-colors hover:opacity-80" data-id="${mach.id}" data-img="${mach.image}">
+            <span class="text-gray-500 mr-1 font-normal text-[17px]">${mach.num}</span>
+            <span class="text-[#555] font-bold text-[17px]">${mach.name}</span>
+          </div>
+        `;
+      });
+
+      // Set default image to machine 3 (Liquid Syrup MFG Plant) as per live loading settings
+      activeMachineImg.src = cats.machines.list[2].image;
+      activeMachineImg.alt = cats.machines.list[2].name;
+
+      // Bind machine list hover event listener
+      const machineItems = document.querySelectorAll(".machine-item");
+      machineItems.forEach(item => {
+        item.addEventListener("mouseover", () => {
+          // Swap image with transition fade
+          activeMachineImg.style.opacity = 0;
+          setTimeout(() => {
+            activeMachineImg.src = item.getAttribute("data-img");
+            activeMachineImg.alt = item.querySelector("span:nth-child(2)").innerText;
+            activeMachineImg.style.opacity = 1;
+          }, 150);
+        });
+      });
+
+      // 6. Populate Banner Slider
+      const sliderContainer = document.getElementById("slides-container");
+      home.slider.forEach((slide, idx) => {
+        const captionHtml = slide.heading ? `
+          <div class="slide-caption-wrapper">
+            <div class="slide_info">
+              <h2>${slide.heading} ${slide.subheading ? `<span>${slide.subheading}</span>` : ''}</h2>
+              ${slide.description ? `<p>${slide.description}</p>` : ''}
+              <a class="slidebtn" href="${slide.buttonUrl}index.html">${slide.buttonText}</a>
+            </div>
+          </div>
+        ` : `
+          <div class="slide-caption-wrapper">
+            <div class="slide_info">
+              <a class="slidebtn" href="${slide.buttonUrl}index.html">${slide.buttonText}</a>
+            </div>
+          </div>
+        `;
+
+        sliderContainer.innerHTML += `
+          <div class="slide-item ${idx === 0 ? 'active' : ''}" style="background-image: url('${slide.image}')">
+            ${captionHtml}
+          </div>
+        `;
+      });
+
+      // Banner Slider Controls logic
+      const slides = document.querySelectorAll(".slide-item");
+      let currentSlide = 0;
+      let slideTimer = null;
+
+      function showSlide(index) {
+        slides[currentSlide].classList.remove("active");
+        currentSlide = (index + slides.length) % slides.length;
+        slides[currentSlide].classList.add("active");
+      }
+
+      function nextSlide() {
+        showSlide(currentSlide + 1);
+      }
+
+      function prevSlide() {
+        showSlide(currentSlide - 1);
+      }
+
+      function startSliderTimer() {
+        clearInterval(slideTimer);
+        slideTimer = setInterval(nextSlide, 4000); // 4000ms pauseTime
+      }
+
+      document.getElementById("slide-prev-btn").addEventListener("click", () => {
+        prevSlide();
+        startSliderTimer();
+      });
+
+      document.getElementById("slide-next-btn").addEventListener("click", () => {
+        nextSlide();
+        startSliderTimer();
+      });
+
+      startSliderTimer();
+
+      // 7. Populate Ticker
+      document.getElementById("home-client-title").innerHTML = home.clienteleTitle.replace("CLIENTELE", "<span>CLIENTELE</span>");
+      const tickerContainer = document.getElementById("client-ticker");
+      
+      // Duplicate client logos twice to allow continuous seamless loop scroll
+      const doubleClientele = [...home.clientele, ...home.clientele];
+      doubleClientele.forEach(logo => {
+        tickerContainer.innerHTML += `
+          <div class="ticker-item">
+            <img src="${logo}" alt="Client Logo" />
+          </div>
+        `;
+      });
+    });
+  </script>
+
+</body>
+</html>

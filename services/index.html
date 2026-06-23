@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulting Services – AAA EXIM is an Engineering Company</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../style.css">
+  
+  <script>window.assetPath = '../';</script>
+  <script src="../content.js"></script>
+  <script src="../js/layout.js"></script>
+  <style>
+    .blue-block-container {
+      background-color: #d8f1fe; /* light blue */
+      padding: 30px 40px;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #000;
+    }
+    .blue-block-container ul {
+      list-style-type: none;
+      padding-left: 0;
+      margin-bottom: 20px;
+    }
+    .blue-block-container li {
+      margin-bottom: 3px;
+    }
+    .blue-block-container li::before {
+      content: "o ";
+      margin-right: 5px;
+    }
+    .blue-block-container h4 {
+      font-weight: bold;
+      margin-top: 20px;
+      margin-bottom: 10px;
+      font-size: 15px;
+    }
+    .blue-block-container p {
+      margin-bottom: 15px;
+    }
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin-top: 30px;
+      margin-bottom: 40px;
+    }
+    .grid-item {
+      padding: 20px 15px;
+      text-align: center;
+      font-size: 13px;
+      font-family: Arial, sans-serif;
+      color: #000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .grid-item h3 {
+      font-weight: bold;
+      font-size: 16px;
+      margin-bottom: 15px;
+      border-bottom: 1px solid #333;
+      padding-bottom: 10px;
+      width: 100%;
+    }
+  </style>
+</head>
+<body class="page-services">
+
+  <div id="header-placeholder"></div>
+
+  <div class="innerbanner">
+    <img src="../images/hero/top-3.png" alt="Consulting Services Banner">
+  </div>
+
+  <div class="content-area">
+    <div class="container mx-auto px-4 mt-8">
+      <div class="site-main sitefull">
+        <article class="page type-page status-publish hentry">
+          
+          <header class="entry-header mb-8 text-center">
+            <h1 class="entry-title font-bold text-[24px] text-gray-800 uppercase" style="color: #333;">CONSULTING SERVICES OF CLEAN ROOMS</h1>
+          </header>
+
+          <div class="entry-content" id="page-content">
+            <div id="blue-block" class="blue-block-container shadow-sm">
+              <!-- Top text -->
+              <div id="services-top-text"></div>
+              
+              <!-- First 9 sections appended here -->
+              <div id="services-text-sections" class="mt-6"></div>
+            </div>
+
+            <!-- Grid for remaining 10 sections -->
+            <div id="services-grid" class="grid-container"></div>
+          </div>
+
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <div id="footer-placeholder"></div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const content = window.siteContent;
+      if (!content) return;
+      
+      const srv = content.pages.services;
+      
+      document.getElementById("services-top-text").innerHTML = srv.text;
+
+      const textSectionsDiv = document.getElementById("services-text-sections");
+      const gridDiv = document.getElementById("services-grid");
+      
+      const colors = [
+        "#fce98a", // 0: Feasibility Studies (Yellow)
+        "#d2c9d8", // 1: Master Planning (Purple)
+        "#c2e4e8", // 2: Concept Engineering (Teal)
+        "#acd5f2", // 3: Basic Engineering (Blue)
+        "#c2e4e8", // 4: Project Management (Teal)
+        "#c2e4e8", // 5: Commissioning (Teal)
+        "#fce98a", // 6: Regulatory Compliance (Yellow)
+        "#d2c9d8", // 7: Technical Training (Purple)
+        "#c2e4e8", // 8: Maintenance Contract (Teal)
+        "#acd5f2"  // 9: Operational Contract (Blue)
+      ];
+
+      srv.sections.forEach((sec, idx) => {
+        if (idx < 9) {
+          textSectionsDiv.innerHTML += `
+            <h4 class="font-bold text-[15px] mt-4 mb-2">${sec.title}</h4>
+            <p class="mb-4">${sec.text}</p>
+          `;
+        } else {
+          const colorIdx = idx - 9;
+          const bgColor = colors[colorIdx] || "#fff";
+          gridDiv.innerHTML += `
+            <div class="grid-item" style="background-color: ${bgColor};">
+              <h3>${sec.title}</h3>
+              <p>${sec.text}</p>
+            </div>
+          `;
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

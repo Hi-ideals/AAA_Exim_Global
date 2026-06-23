@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery – AAA EXIM is an Engineering Company</title>
+  
+  <!-- FontAwesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Custom CSS stylesheet -->
+  <link rel="stylesheet" href="../style.css">
+  
+  <!-- Content Configuration and Layout Script -->
+  <script>window.assetPath = '../';</script>
+  <script src="../content.js"></script>
+  <script src="../js/layout.js"></script>
+</head>
+<body class="page-gallery">
+
+  <!-- Header Section Injected dynamically -->
+  <div id="header-placeholder"></div>
+
+  <!-- Inner Banner -->
+  <div class="innerbanner">
+    <img src="../images/hero/top-3.png" alt="Gallery Banner">
+  </div>
+
+  <!-- Main Content Area -->
+  <div class="content-area">
+    <div class="container mx-auto">
+      <div class="site-main sitefull">
+        <article class="page type-page status-publish hentry">
+          
+          <header class="entry-header">
+            <h1 class="entry-title" id="page-title">Gallery</h1>
+          </header>
+
+          <div class="entry-content">
+            <!-- Grid containing 30 thumbnails -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6" id="gallery-grid">
+              <!-- Rendered dynamically -->
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Popup Overlay Modal -->
+  <div id="lightbox" class="lightbox-modal">
+    <div class="lightbox-content">
+      <span class="lightbox-close" id="lightbox-close"><i class="fa fa-times"></i></span>
+      <span class="lightbox-nav lightbox-prev" id="lightbox-prev"><i class="fa fa-chevron-left"></i></span>
+      <img id="lightbox-img" src="" alt="Full preview">
+      <span class="lightbox-nav lightbox-next" id="lightbox-next"><i class="fa fa-chevron-right"></i></span>
+    </div>
+  </div>
+
+  <!-- Footer Section Injected dynamically -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Page Logic Execution Script -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const content = window.siteContent;
+      if (!content) return;
+      
+      const gallery = content.pages["recent-launch"];
+      document.getElementById("page-title").innerText = gallery.title;
+
+      const grid = document.getElementById("gallery-grid");
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightbox-img");
+      let activeIdx = 0;
+
+      // Populate Grid items
+      gallery.images.forEach((img, idx) => {
+        // Exclude path folders and get filename for descriptive alt/hover if needed, but original uses clean
+        grid.innerHTML += `
+          <div class="border border-gray-200 p-1 bg-white shadow-sm hover:shadow-md rounded-sm cursor-pointer overflow-hidden transition-all duration-300 group" data-index="${idx}">
+            <div class="w-full h-48 overflow-hidden bg-gray-100 flex items-center justify-center">
+              <img src="../${img.thumb}" alt="Gallery Image ${idx + 1}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+            </div>
+          </div>
+        `;
+      });
+
+      const cards = grid.querySelectorAll("[data-index]");
+
+      // Lightbox Actions
+      function openLightbox(index) {
+        activeIdx = index;
+        const imgObj = gallery.images[activeIdx];
+        lightboxImg.src = "../" + imgObj.full;
+        lightboxImg.alt = "Gallery Full Image " + (activeIdx + 1);
+        lightbox.classList.add("open");
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("open");
+      }
+
+      function nextImage() {
+        activeIdx = (activeIdx + 1) % gallery.images.length;
+        openLightbox(activeIdx);
+      }
+
+      function prevImage() {
+        activeIdx = (activeIdx - 1 + gallery.images.length) % gallery.images.length;
+        openLightbox(activeIdx);
+      }
+
+      // Bind Clicks
+      cards.forEach(card => {
+        card.addEventListener("click", () => {
+          const idx = parseInt(card.getAttribute("data-index"));
+          openLightbox(idx);
+        });
+      });
+
+      document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+      document.getElementById("lightbox-prev").addEventListener("click", prevImage);
+      document.getElementById("lightbox-next").addEventListener("click", nextImage);
+
+      // Close on background click
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) {
+          closeLightbox();
+        }
+      });
+
+      // Bind Keyboard Navigation
+      document.addEventListener("keydown", (e) => {
+        if (!lightbox.classList.contains("open")) return;
+        if (e.key === "ArrowRight") {
+          nextImage();
+        } else if (e.key === "ArrowLeft") {
+          prevImage();
+        } else if (e.key === "Escape") {
+          closeLightbox();
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

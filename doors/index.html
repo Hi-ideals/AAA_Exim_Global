@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doors – AAA EXIM is an Engineering Company</title>
+  
+  <!-- FontAwesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Custom CSS stylesheet -->
+  <link rel="stylesheet" href="../style.css">
+  
+  <!-- Content Configuration and Layout Script -->
+  <script>window.assetPath = '../';</script>
+  <script src="../content.js"></script>
+  <script src="../js/layout.js"></script>
+</head>
+<body class="page-product">
+
+  <!-- Header Section Injected dynamically -->
+  <div id="header-placeholder"></div>
+
+  <!-- Inner Banner -->
+  <div class="innerbanner">
+    <img src="../images/hero/top-3.png" alt="Doors Banner">
+  </div>
+
+  <!-- Main Content Area -->
+  <div class="content-area">
+    <div class="container mx-auto">
+      <div class="site-main sitefull">
+        <article class="page type-page status-publish hentry">
+          
+          <header class="entry-header">
+            <h1 class="entry-title" id="page-title">Doors</h1>
+          </header>
+
+          <div class="entry-content text-justify" id="page-content">
+            <!-- Dynamically populated product layout -->
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Section Injected dynamically -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Page Logic Execution Script -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const content = window.siteContent;
+      if (!content) return;
+      
+      const pageData = content.pages["doors"];
+      document.getElementById("page-title").innerText = pageData.title;
+
+      const pageContent = document.getElementById("page-content");
+      
+      if (pageData.image) {
+        pageContent.innerHTML = `
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2 text-[16px] leading-relaxed text-gray-700 font-medium font-['Arimo']">
+              <p>${pageData.text}</p>
+            </div>
+            <div class="lg:col-span-1">
+              <div class="border border-gray-200 p-1 bg-white shadow-sm rounded-sm">
+                <img src="../${pageData.image}" alt="${pageData.title}" class="w-full h-auto object-cover" />
+              </div>
+            </div>
+          </div>
+        `;
+      } else if (pageData.images) {
+        let imgsHtml = '<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6 lg:mt-0">';
+        pageData.images.forEach(img => {
+          imgsHtml += `
+            <div class="border border-gray-200 p-1 bg-white shadow-sm rounded-sm">
+              <img src="../${img}" alt="${pageData.title}" class="w-full h-auto object-cover" />
+            </div>
+          `;
+        });
+        imgsHtml += '</div>';
+
+        pageContent.innerHTML = `
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2 text-[16px] leading-relaxed text-gray-700 font-medium font-['Arimo']">
+              <p>${pageData.text}</p>
+            </div>
+            <div class="lg:col-span-1">
+              ${imgsHtml}
+            </div>
+          </div>
+        `;
+      }
+    });
+  </script>
+
+</body>
+</html>

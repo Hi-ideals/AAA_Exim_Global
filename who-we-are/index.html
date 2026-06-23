@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Who We Are – AAA EXIM is an Engineering Company</title>
+  
+  <!-- FontAwesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Custom CSS stylesheet -->
+  <link rel="stylesheet" href="../style.css">
+  
+  <!-- Content Configuration and Layout Script -->
+  <script>window.assetPath = '../';</script>
+  <script src="../content.js"></script>
+  <script src="../js/layout.js"></script>
+</head>
+<body class="page-who-we-are">
+
+  <!-- Header Section Injected dynamically -->
+  <div id="header-placeholder"></div>
+
+  <!-- Inner Banner -->
+  <div class="innerbanner">
+    <img src="../images/hero/top-3.png" alt="Who We Are Banner">
+  </div>
+
+  <!-- Main Content Area -->
+  <div class="content-area">
+    <div class="container mx-auto">
+      <div class="site-main sitefull">
+        <article class="post-13 page type-page status-publish hentry">
+          
+          <header class="entry-header">
+            <h1 class="entry-title" id="page-title">Who We Are</h1>
+          </header>
+
+          <div class="entry-content text-justify space-y-8" id="page-content">
+            
+            <!-- Company Overview and Side Image -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+              <div class="lg:col-span-2">
+                <p class="text-[16px] leading-relaxed text-gray-700 font-medium" id="who-main-text"></p>
+              </div>
+              <div class="lg:col-span-1">
+                <div class="border border-gray-200 p-1 bg-white shadow-sm rounded-sm">
+                  <img id="who-side-img" src="" alt="Who We Are Graphic" class="w-full h-auto object-cover" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Core Services List -->
+            <div class="pt-4">
+              <ul class="space-y-4 list-disc pl-5 text-[16px] text-gray-700 font-medium" id="who-core-list">
+                <!-- Rendered dynamically -->
+              </ul>
+            </div>
+
+            <hr class="border-gray-200 my-8" />
+
+            <!-- Quality & Objectives -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 bg-gray-50 p-6 rounded-sm border border-gray-100">
+              <div>
+                <h3 class="text-xl font-bold text-gray-800 uppercase mb-3" id="who-quality-title"></h3>
+                <p class="text-[16px] leading-relaxed text-gray-600" id="who-quality-text"></p>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-gray-800 uppercase mb-3" id="who-objectives-title"></h3>
+                <p class="text-[16px] leading-relaxed text-gray-600" id="who-objectives-text"></p>
+              </div>
+            </div>
+
+            <!-- Project Integration -->
+            <div class="space-y-4">
+              <h3 class="text-xl font-bold text-gray-800 uppercase border-b border-[#1b4e9b] pb-2" id="who-integration-title"></h3>
+              <p class="text-[16px] text-gray-700 font-semibold" id="who-integration-text"></p>
+              <ul class="space-y-2 list-disc pl-5 text-[16px] text-gray-600" id="who-integration-list">
+                <!-- Rendered dynamically -->
+              </ul>
+            </div>
+
+            <hr class="border-gray-200 my-8" />
+
+            <!-- Services Categories -->
+            <div class="space-y-4">
+              <h3 class="text-lg font-bold text-gray-800" id="who-cats-title"></h3>
+              <h4 class="text-md font-semibold text-[#1b4e9b]" id="who-services-title"></h4>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-[16px] text-gray-700 font-medium bg-gray-50 p-6 border border-gray-100" id="who-services-list">
+                <!-- Rendered dynamically -->
+              </div>
+            </div>
+
+            <hr class="border-gray-200 my-8" />
+
+            <!-- Key Personnel Profile -->
+            <div id="who-personnel-block" class="w-full bg-[#ffe97d] text-black p-8 md:p-10 mb-6">
+              <!-- Rendered dynamically -->
+            </div>
+
+            <!-- Key Technical Team -->
+            <div id="who-team-block" class="w-full bg-[#c0ebf1] text-black p-8 md:p-10">
+              <!-- Rendered dynamically -->
+            </div>
+
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Section Injected dynamically -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Page Logic Execution Script -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const content = window.siteContent;
+      if (!content) return;
+      
+      const who = content.pages["who-we-are"];
+
+      // Title & Basic Info
+      document.getElementById("page-title").innerText = who.title;
+      document.getElementById("who-main-text").innerHTML = who.mainText;
+      document.getElementById("who-side-img").src = "../" + who.sideImage;
+
+      // Core List
+      const coreList = document.getElementById("who-core-list");
+      who.listItems.forEach(item => {
+        coreList.innerHTML += `<li>${item}</li>`;
+      });
+
+      // Quality Section
+      document.getElementById("who-quality-title").innerText = who.qualityTitle;
+      document.getElementById("who-quality-text").innerText = who.qualityText;
+      document.getElementById("who-objectives-title").innerText = who.objectivesTitle;
+      document.getElementById("who-objectives-text").innerText = who.objectivesText;
+
+      // Project Integration
+      document.getElementById("who-integration-title").innerText = who.integrationTitle;
+      document.getElementById("who-integration-text").innerText = who.integrationText;
+      const integrationList = document.getElementById("who-integration-list");
+      who.integrationList.forEach(item => {
+        integrationList.innerHTML += `<li>${item}</li>`;
+      });
+
+      // Services Categories
+      document.getElementById("who-cats-title").innerText = who.categoriesTitle;
+      document.getElementById("who-services-title").innerText = who.servicesListTitle;
+      const servicesList = document.getElementById("who-services-list");
+      who.servicesList.forEach(item => {
+        servicesList.innerHTML += `
+          <div class="flex items-center space-x-2">
+            <i class="fa fa-angle-right text-[#1b4e9b] font-bold"></i>
+            <span>${item}</span>
+          </div>
+        `;
+      });
+
+      // Key Personnel
+      const persContainer = document.getElementById("who-personnel-block");
+      const p = who.personnel[0];
+      const fullDesc = `${p.role} , ${p.description}`;
+      const parts = fullDesc.split("He is well versed");
+      const p1 = parts[0] ? `<p class="text-justify font-medium" style="font-size:16px; margin: 10px 0 !important; line-height: 1.6;">${parts[0].trim()}</p>` : "";
+      const p2 = parts[1] ? `<p class="text-justify font-medium" style="font-size:16px; margin: 10px 0 !important; line-height: 1.6;">He is well versed${parts[1]}</p>` : "";
+
+      persContainer.innerHTML = `
+        <h1 class="wp-block-heading uppercase" style="font-size:32px; font-weight: bold; font-family: 'Roboto Condensed', sans-serif;">KEY PERSONNEL</h1>
+        <p style="font-size:22px; line-height:1.5; margin: 15px 0 10px 0;"><strong>${p.name}</strong></p>
+        <hr class="border-t border-black my-4" />
+        ${p1}
+        ${p2}
+      `;
+
+      // Technical Team
+      const teamContainer = document.getElementById("who-team-block");
+      let teamHtml = `
+        <h2 class="wp-block-heading" style="font-size:32px; font-weight: bold; font-family: 'Roboto Condensed', sans-serif;">OUR KEY TECHNICAL TEAM</h2>
+        <hr class="border-t border-gray-400 opacity-50 my-4" />
+      `;
+
+      who.team.forEach(t => {
+        let headerText = "";
+        if (t.name.includes("V .Gupta")) {
+          headerText = `V .Gupta : (Director )-HVAC and Clean Room`;
+        } else if (t.name.includes("N Chandra shekhar")) {
+          headerText = `${t.name} ( ${t.role})`;
+        } else if (t.name.includes("Sudhakar Babu")) {
+          headerText = `${t.name} ( ${t.role} )`;
+        } else {
+          headerText = `${t.name} (${t.role})`;
+        }
+
+        teamHtml += `
+          <p class="text-justify font-medium" style="font-size:16px; margin: 25px 0 !important; line-height: 1.6;">
+            <strong>${headerText}</strong><br>${t.desc}
+          </p>
+        `;
+      });
+      teamContainer.innerHTML = teamHtml;
+    });
+  </script>
+
+</body>
+</html>

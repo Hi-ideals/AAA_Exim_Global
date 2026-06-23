@@ -1,0 +1,270 @@
+================================================================================
+PAGE: air-equipment.html
+TITLE: Clean Air Equipment
+================================================================================
+
+TEXT CONTENT:
+We have state of art manufacturing facility for Clean Air Equipment ,majorly used in the laboratory and Pharmaceutical formulation facilities to protect workers, products by contamination. Laminar Air Flow unit( LAF): Pharmaceutical manufacturing/laboratory testing operations are carried out with the safe area of LAF as recommended by GMP standards Fume hoods to control the fumes generated within the hood, and removing them as air flows into the hood and then out via the laboratory exhaust system. Containing vapors, dusts, gases, and fumes generated within the hood, and removing them as air flows into the hood and then out via the laboratory exhaust system. Contributing to laboratory ventilation as air flows through the hood. Dynamic Pass Box( DPB): To avoid the cross contamination between the adjacent rooms of Pharmaceutical manufacturing/laboratory testing rooms. Sterile Garments Cubicle: One of the source of clean room contamination is men movement , so men should wear the sterile garments to avoid the contamination inside the clean rooms, Washed and clean garments can be stored inside the Sterile Garment Stores to ensure the garments in sterile conditions. p { text-align: justify !important; font-size: 16px !important; margin: 10px 10px 10px 10px !important; }
+
+IMAGES:
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/logo.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/top-3.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/DBP.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/DBP2-1024x768.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/DBP4.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/DBP5.png | ALT: 
+
+
+================================================================================
+PAGE: air-handlers.html
+TITLE: Air Handlers
+================================================================================
+
+TEXT CONTENT:
+AAA EXIM is adept at designing and fabricating the “right “ heating, cooling, and ventilation system for your cleanroom operation in a wide variety of industries. And getting the specification and design right the first time is very important since HVAC is integrated into a building’s framework, making modifications both time consuming and expensive. Additionally, the design, installation, commissioning, and qualification of cleanroom HVAC systems is one of the top considerations in many industries, particularly for pharmaceutical, biotechnology manufacturing facilities . The AHU will play Vital role cleanroom air management system for compliant system to help maintain each cleanroom’s clean environment by allowing the appropriate volume of clean air to each room at a precise temperature and humidity per your requirements. AHU AAA EXIM manufactures special purpose cleanroom air handlers (AHU’s) and air handling systems for other HVAC applications. We’re capable of supplying a wide array of air handlers that range from simple re-circulating supply air fans to air handler units with DX cooling coils, chilled water coils, electric heat or hot water heat coils, face and bipass dampers, and humidifiers. Our air handlers range in size from 1,000 to 35,000 CFM. Each air handling unit incorporates heavy-duty components to provide dependable continuous operation with minimum noise levels and maintenance. Models are available with a variety of options to meet specific application requirements. Each air handler model offers product features that deliver significant benefits to end-users. The HVAC supporting cleanrooms is a key utility that must be specified correctly to maintain project costs and to comply with GMP requirements. AAA EXIM can assist you in your project, as we have for clients worldwide for many years, making your cleanroom HVAC, the best that it can be. p { text-align: justify !important; font-size: 16px !important; margin: 10px 10px 10px 10px !important; }
+
+IMAGES:
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/logo.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/top-3.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/Air-Handlers.jpg | ALT: 
+
+
+================================================================================
+PAGE: ceiling-panels.html
+TITLE: Ceiling Panels
+================================================================================
+
+TEXT CONTENT:
+Modular Ceiling panels bear on the walls to complete the sealed cleanroom envelope and support the suspended cleanroom ceiling system directly below. The sealed, modular, load bearing top deck is made of prefabricated structural sections spanning the width of the cleanroom. The metal lined top deck seals the cleanroom and forms an airtight negative pressure return air plenum above the cleanroom ceiling. This forms a protective negative pressure envelope to ensure leak free performance. The top deck can support the air handlers, mechanical equipment, ductwork above the structure and cleanroom ceiling below. Our standard cleanroom deck panels are constructed with welded structural C-stud on 24” centers or less and covered with one of the deck skins mentioned below. Our standard deck is designed for a 35 lb. per square foot rating. p { text-align: justify !important; font-size: 16px !important; margin: 10px 10px 10px 10px !important; }
+
+IMAGES:
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/logo.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/top-3.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/ceilling-panel.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/ceillling-panel1.jpg | ALT: 
+
+
+================================================================================
+PAGE: clean-rooms.html
+TITLE: Softwall Clean Rooms
+================================================================================
+
+TEXT CONTENT:
+Our modular softwall cleanrooms are designed to provide clean environments from ISO Standard 14644 Class 3 to Class 8. Softwall cleanrooms are positive air pressure, single air pass, portable modular structures that can be custom manufactured to your specifications. Our standard units consist of painted steel framing that can be fastened to the ground, aluminum gasketed ceiling grid with an interior height of 7’ to 10’. Solid clear vinyl curtains enclose the sides with an access door consisting of vinyl strips that overlap. Clean air is provided through the HEPA filter fan units located in the ceiling (quantity based on size & classification). Lighting is provided by the ceiling grid mounted, sealed cleanroom fixtures. Air passes vertically down through the cleanroom and exits through a space at the bottom perimeter of the curtain walls. Softwall cleanrooms may require air conditioning to be ducted from your building’s HVAC system or separate supplementary air conditioning can be provided. Our softwall cleanrooms are easy to upgrade to a higher cleanliness should that become necessary as your process and needs change. The following are features and options you may want to consider: Anti-static/low-outgassing curtains PVC plastic panels Lightweight solid acrylic panels Polycarbonate clear-view panels StaInless steel frames Suspension from building roof above All of the components for softwall cleanrooms are prefabricated and completely modular. They can be installed by our factory-trained personnel or shipped and installed by our customer. p { text-align: justify !important; font-size: 16px !important; margin: 10px 10px 10px 10px !important; }
+
+IMAGES:
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/logo.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/top-3.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/mod3.jpg | ALT: 
+
+
+================================================================================
+PAGE: doors.html
+TITLE: Doors
+================================================================================
+
+TEXT CONTENT:
+Our standard doors are constructed of GI Powder coated Sheets and Frame work Hollow metal, painted steel, stainless steel, automatic or manually operated, overhead rollup or sliding doors are all other options available and can all be easily built in to meet any special requirements. Door hardware can be supplied to your specifications. p { text-align: justify !important; font-size: 16px !important; margin: 10px 10px 10px 10px !important; }
+
+IMAGES:
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/logo.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/top-3.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/door.jpg | ALT: 
+
+
+================================================================================
+PAGE: flooring.html
+TITLE: Flooring
+================================================================================
+
+TEXT CONTENT:
+Flooring is very specific based on location and the cleanroom use. Much like our cleanrooms each floor is designed to meet your specific needs. Options for cleanroom flooring include a wide range of different types of flooring from tile to heat welded sheet flooring. Some of the more common floors we install in our cleanrooms include Static Dissipative Tile or SDT, which safeguards against the buildup of static electricity and is used by many electronic manufacturers. Homogeneous & inlaid sheet vinyl flooring is used by many of the Pharmaceutical manufactures for its antibacterial properties. Epoxy flooring is sometimes used for a general purpose floor. p { text-align: justify !important; font-size: 16px !important; margin: 10px 10px 10px 10px !important; }
+
+IMAGES:
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/logo.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/top-3.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/flooring-1024x768.jpg | ALT: 
+
+
+================================================================================
+PAGE: get-in-touch.html
+TITLE: Get In Touch
+================================================================================
+
+TEXT CONTENT:
+TO KNOW MORE PLEASE CONTACT MR. SANTOSH KUMAR +91 9010815438 Office: +91 9010815438 | santoshkumar@aaaaeximglobal.com | www.aaaaeximglobal.com REGISTERED OFFICE: AAA EXIM, 1617, 2nd Floor, Old MIG,BHEl, Lingamally, Hyderabad-502032. India Branch Office-1: Plot No.16, Maahadev Colony, Shiva Nagar-North, Bidar-585418, Karnataka Branch Office-2: #147-3, 3rd Floor, Laxminivasa, Sanjaynagar, Bangalore-560094, Karnataka Branch Office-3: 910/0, Opp. Apparel Park, Doddaballapura, Bangalore Rural-561203, Karnataka Branch Office-4: 10069, ARASAT ALHENADIA, BAGHDAD-10069, IRAQ Branch Office-5: AMURAJ PHARMACEUTICALS & GENERAL TRADING- FZCO, DUBAI Contact Us: Your name Your email Subject Your message (optional)
+
+IMAGES:
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/logo.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/top-3.png | ALT: 
+
+
+================================================================================
+PAGE: geze.html
+TITLE: Wall Panels
+================================================================================
+
+TEXT CONTENT:
+Modular Load Bearing Walls – At the center of our cleanroom design is our pre-fabricated modular, load-bearing, air return partition wall system. Sealed modular wall panels form the wall and provide built-in air return chases. Our modular, load bearing air return wall system is specifically designed and manufactured for cleanrooms. It provides a low wall or raised floor air return concept with load-bearing strength, yet our standard wall panels are light enough to be easily handled by two men. Our cleanroom panels are pre-fabricated at our factory, eliminating both cutting and dust generation during on-site installation. There are no exposed fasteners, screw heads, gaps or caulked joints to mar the appearance and cleanliness of the cleanroom. Quality and cleanliness are built in at the factory. Our cleanroom walls are constructed of welded galvanized C-stud with factory finished wall material. Air return chases are aluminum or metal lined and available in various depths, with overall one piece panel lengths to over 25 feet long. Our wall finishes provide smooth, non-shedding, scratch and stain resistant surfaces. Wall panels are erected side by side and locked together with Tek screws and/or heavy duty cam acting, hook latch fasteners, requiring only ½ turn to securely lock the panels together. Walls can be erected with access to only one side and require no special tools. AAA EXIM. manufactures both load-bearing and non load-bearing, partition wall panels for cleanrooms in all sizes and configurations. Load-bearing wall panels utilize “built-in” air return ducts as part of the metal lined interior of the panels. These wall panels utilize adjustable return air grilles, double pane flush windows, built-in electrical outlets and process piping for gases and liquids, as specified. Non load-bearing wall panels are used with external sheet metal ductwork systems and for internal partition walls. Load-Bearing Air Return Cleanroom Wall Panels Most modular cleanrooms built by Clean Air Technology utilize load-bearing air return wall panels. These panels support the load-bearing top deck that closes and seals the top of the cleanroom and serves as a mechanical and process equipment mezzanine. Each wall panel can be used for air return as part of the cleanroom air return system. Non Load-Bearing Clean Room Wall Panels Non load-bearing wall panels and partition wall panels custom manufactured to order. These are a perfect solution for a quick upgrade to your lab or facility. p { text-align: justify !important; font-size: 16px !important; margin: 10px 10px 10px 10px !important; }
+
+IMAGES:
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/logo.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/top-3.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/wall-penel.jpg | ALT: 
+
+
+================================================================================
+PAGE: home.html
+TITLE: AAA EXIM GLOBAL PHARMA EQUIPMENTS
+================================================================================
+
+TEXT CONTENT:
+pharmaceutical products BP/USP Omeprazole DC Pellets Pantoprazole Sodium Pellets Paracetamol + Orphenadrine Granules Lansoprazole Pallets Esmoprazole Magnesium E/C Pellets Raberazole Gabapentin granulated powder for capsules Mefenamic Acid Granules powder for Tablets pharmaceutical packaging Materials Printed Aluminium foils for Tablets and Capsules PVC foils for Tab/Capsules Empty Cartons for Tab/Capsules Empty Capsules pharmaceutical machines 01 Automatic Ointments MFG Plant 02 Automatic Tube Filling 03 Liquid Syrup MFG. Plant 04 Tablet Granulation Secation 05 V Con Blender 06 Ribbon Blender 07 Coating Pan 08 HVAC System for Clean Rooms 09 FBC 10 Liquid Manufacturing Plant ESTEEMED CLIENTELE Previous Next
+
+IMAGES:
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/logo.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider1.png | ALT: AAA EXIM is an Engineering Company Clean rooms and HVAC Projects 
+
+
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider2.png | ALT: AAA EXIM is an Engineering Company Clean rooms and HVAC Projects 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider3.png | ALT: Office Area
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider5.png | ALT: Granulation Area
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider5.png | ALT: Granulation Area
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider6.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/wall-penel.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/ceilling-panel.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/window.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/door.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/flooring.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/Air-Handlers.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/air-1.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/room.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/11/pharma-tablet-capsule-packaging-foil.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/10/vertical.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/plugins/elementor/assets/images/placeholder.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/10/Automatic__Ointments_MFG_Plant.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/10/Automatic__Tube_Filling.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/10/Liquid_Syrup_MFG._Plant.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/10/Tablet_Granulation_Secation.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/10/Ribbon_Blender.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/10/V_Con_Blender.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/10/Coating_Pan.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/10/Lab-Model-Processor-Wruster-Coater.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/10/FBC.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/10/Liquid-Manufaturing-Plant.png | ALT: 
+
+
+================================================================================
+PAGE: recent-launch.html
+TITLE: Gallery
+================================================================================
+
+TEXT CONTENT:
+
+
+IMAGES:
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/logo.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/top-3.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider3-1024x573-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider4-1024x469-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider5-1024x573-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider6-1024x574-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider7-1024x576-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider8-1024x573-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider9-1024x575-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider10-1024x575-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider11-1024x573-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider12-1024x576-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider18-1024x574-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider17-1024x576-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider16-1024x574-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider15-1024x574-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider14-1024x575-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider13-1024x577-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/room-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/mod3-800x480.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/air-800x480.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/DBP4-800x480.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/DBP3-800x480.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/DBP2-1024x768-800x480.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/DBP-800x480.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/Air-Handlers-800x480.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/flooring-1024x768-800x480.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/door-800x480.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/window-1024x768-800x480.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/ceillling-panel1-800x480.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/ceilling-panel-800x480.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/wall-penel-800x480.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider3.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider4.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider5.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider6.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider7.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider8.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider9.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider10.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider11.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider12.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider18.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider17.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider16.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider15.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider14.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider13.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/room.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/mod3.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/air.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/DBP4.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/DBP3.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/DBP2.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/DBP.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/Air-Handlers.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/flooring.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/door.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/window.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/ceillling-panel1.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/ceilling-panel.jpg | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/wall-penel.jpg | ALT: 
+
+
+================================================================================
+PAGE: services.html
+TITLE: Consulting Services
+================================================================================
+
+TEXT CONTENT:
+Consulting Services of Clean rooms We can provide a complete clean room Design services right from Conceptual stage to commissioning of Project with Plot planning structural, mechanical and electrical disciplines. After gathering relevant data of the project, we inspect the proposed site thoroughly and carry out field measurements, and prepare the Preliminary report of the Project with challenges involved in the project , identifying the scope of work to be carried out by Client , Contractor and other parties. Our detailed services are as below. 1)Studies of requirements , basic engineering & preparation of Project Reports . 2)Pharmaceutical / biotech formulation plants – Solids and Liquid forms / Sterile and non sterile products 3)R & D Laboratories . 4)Analytical Laboratories. 5)H V A C systems – industrial and clean rooms 6) Utilities & other Infrastructural facilities for industries . 7)Upgradation / remodeling / extension of existing buildings / plants. 8) Plant & Machinery auditing / Inspection. 9)Aseptic & clean ro.oms. 10) Dry Rooms. After awarding the Project we provide following services. o Conceptual Planning o Preliminary Design + Project Report and Budget Estimates o Basic Engineering o Detailed Planning o Working Drawings o Specifications o Schedule of Quantities and Preparation of Tender Documents o Detailed Cost Estimates o Comparative Statement for Tenders-Commercial & Technical o Recommendations for Awards of contracts o Contract Agreement o Verification and approval of Shop Drawings o Project Management o Periodic Site Supervision o Testing and Commissioning Participation o Assistance with As-Installed Drawings o Validation documents preparation IN NUT SHELL WE PROVIDE COST EFFECTIVE & TIME BOUND TOTAL ENGINEERING SOLUTIONS FOR PROJECTS MEDICAL, PHARMACUETICAL, MICROBIAL/CELL CULTUR, AND HEALTH SCIENCES FACILITIES; ASEPTIC FILLING, MEDICAL DEVICES,ELECTRONIS, OPTICS, AEROSPACE, AND MANUFACTURING CLEANROOMS–FROM CONCEPTS TO COMMISSIONING. Up gradation and Expansion projects We can upgrade the old facilities to new facilities as per current norms and regulations by analyzing existing system , modifying and retrofitting Soft wall Clean room rooms We provides complete design and consulting in construction of Soft wall clean rooms specially for Electronics assembling facilities. Dry rooms with Temperature & Humidity Controlled facilities We specialize in the design, consulting of temperature and humidity controlled dry rooms providing cost effective solutions to Client. Laboratories where product is hazardous to operators Design of such clean rooms for hazardous processes where use flammable and potentially explosive materials are used in the process, we can give completely safe systems by our experience and risk free solutions. Laboratories and Manufacturing facilities for Ayurvedic and Homeopathy Medicines Design of clean rooms for Ayurvedic and Homeopathy Medicines Need special attention and experience. Specially in Homeopathic manufacturing process spirit is involved , HVAC system plays vital role in this facility to safeguard from Hazardous and fire accidents, we can give completely safe systems by our experience and risk free solutions. BSL-3/ABSL-3 Facilities. Design of BSL-3/ABSL-3 Facilities is the most challenging task for any Clean room designers, as failure of the HVAC system can lead to disaster for surrounding environment and, Animals and Human Being. Perfect HAVC system can safeguard from Hazardous situation, proper safety precatautions with Personnel Protection Equipments to be suggested during the handing over of such Facilities to counter the risk of pathogen/Biological Toxins for Operators and environment. In this type of facilities each and every activity should be done according to Standard operating Procedure(SOP) , and only well trained operator can manage the operations of such facilities. We can provide complete risk free solutions for new BSL-3/ABSL-3 Projects, ensuring the safety of Human/animals and Environment. Electrical Works For HVAC and Clean rooms We have a team of Electrical Engineers with hands of experience in designing Clean rooms. Our Design team will analyze the complete electrical scope of work provides the value added services. BMS/BAS Works For HVAC and Clean rooms Our Expert Engineers having vast experience in designing BAS/BMS system can give complete solutions for HAVC and Clean room projects automation and power saving systems, so that cost of manufacturing can be reduced by adopting latest instruments and software available in the market. Co-ordination between Contractors. As we design complete project in house, we co-ordinate all the services in house and issue the drawings for construction so that there will be very few issues at site during the installation. As we do pre-engineering for all the services before issuing the drawings to construction, maximum interference between the services is identified during the preparation of drawing stage, and resolved before issuing the final drawings. During the Construction we arrange regular site meetings with all the agencies involved and interact with them for co-coordinating the interference of services. We provide quick alternative solutions to contractor to proceed with their works so that the time line of the project is respected as per the schedule. Finally we co-ordinate with Testing and Commissioning team to make sure that project is running as per the Design. Feasibility Studies AAA EXIM shall provide its customers with a complete feasibility study Reports comprising of: Market Study, Technical Study & Financial Study Master Planning AAA EXIM shall provide a Master Plan, also called a comprehensive plan, providing a long-term vision for the built in environment of the Pharmaceuticals Factory and Laboratory. Concept Engineering AAA EXIM shall provide methods for determining what features a Pharmaceutical Plant should have, and what metrics can be used to measure the quality or performance of the entire Plant. Basic Engineering And Detailed Engineering Detailed Engineering is the essential bridge between the basic engineering and construction phase of a project and AAA EXIM shall implement the same. Project Management Project management in their field of operations consists of the application of knowledge, abilities, tools and techniques to enable them to complete the project and run it in the best possible way and ways and AAA EXIM shall carry out the same.. Commissioning/ Validation AAA EXIM shaAAA EXIM shall carry out the Commissioning/Validation which includes the following: Generation of User requirement sheets, Design Qualification, FAT ( Factory Acceptance Test) etc Regulatory Compliance Support AAA EXIM shall provide Regulatory Compliance Support which includes Advisory Services vizcGMP (current Good Manufacturing Practice) compliance & Technical Assistance viz Site Master files, all relevant Dossier preparations and compilations etc. Technical Training AAA EXIM shall carry out Technical Training which includes comprehensive Production training, training in GMP and their Compliance, GMP Auditor Training for Quality Systems, training in GMP requirements for pharmaceutical facilities, WHO-GMP requirements etc., Maintenance Contract AAA EXIM shall take up comprehensive maintenance contract on a yearly basis. Operational Contract AAA EXIMshall take up Operational contract on yearly basis. Effectively AAA EXIM will operate the complete plant for commercial purposes for its client for various contracted periods.
+
+IMAGES:
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/logo.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/top-3.png | ALT: 
+
+
+================================================================================
+PAGE: who-we-are.html
+TITLE: Who We Are
+================================================================================
+
+TEXT CONTENT:
+AAA EXIM is an Engineering Company for Clean rooms and HVAC Projects, which is present in the market since 2018 . The company is mainly engaged in setting up of Pharmaceuticals Industries starting from conceptualization , planning , coordination , project management , basic design , detailing , follow up , execution and commissioning of new plants or extensions and remodeling of existing plants . AAA EXIM , is a conglomeration of Engineers and Pharmaceutical Formulation Experts with long track records of handling such projects. Company’s office is located in Hyderabad with necessary infrastructure for carrying out the necessary planning and engineering work. The founder of the company ( Santosh Kumar ) is a Mechanical Engineer by qualification and has vast experience of handling various aspects of projects for 20 years, have worked for German MNC like Fitchener India Pvt Ltd and Group D G of Portugal along with Mr. N Chandra shekhar M.Pharma , MBA ( 25 Years of Pharma products Formulation Expert) AAA EXIM offers Turnkey Services for setting up of Pharmaceutical and Process Industry projects as per WHO, GMP, USFDA, PICS, MHRA, TGA and EU GMP guidelines. AAA EXIM provides turnkey design engineering service to make a GMP compliant functional manufacturing plant from concept to commissioning. All the necessary services like Concept designing, Structural Designing, Mechanical, HVAC, BMS, Electrical and Piping Designing, Erection, Commissioning, Validation, Testing, Operation and Training are provided by the Firm. AAA EXIM also provides services for procurement of electrical, HVAC, Piping, and Process equipments with active on site project management (PMC) and validation documentation. AAA EXIM carries out all services with close coordination within its core team, for integration of project, resulting in cost-effective and timely project completion. QUALITY AAA EXIM have firm commitment to Quality Project Management and Engineering solutions for Pharmaceuticals, Biotech and Healthcare Industry. AAA EXIM believes in the principle of Quality by Design. Quality Objectives: To protect the environment by promoting usage of environment friendly materials and non-conventional energy sources. To optimize the capital and recurring cost of every project by providing cost efficient and technologically advanced solutions. PROJECT INTEGRATION : For AAA EXIM, Integration is the single most important activity for any Pharmaceutical project. Pharmaceutical Projects are complex in nature, having features such as : Stringent Guidelines like WHO, GMP, USFDA, PICS, MHRA, TGA and EU GMP guidelines. Constant focus on the quality of final product. For a mid-sized Pharmaceutical plant construction, different trade agencies are required. Pharmaceutical plant are becoming more wired and automated. At AAA EXIM , they integrate, articulate & unify the entire sub-processes into a cohesive whole Unit. Project Integration has always been their USP. With their experience in handling turnkey Pharmaceutical Projects, they ensure that professional integration of project will have plenty of benefits to their clients like: Client oriented approach assuring the client a true Single Point Responsibility. Firm and fixed prices throughout the project execution. End-to-end management by the designer and the executer. Superior quality of the works. Timely handing over of the project to generate quicker Return on Investment (ROI). Last but not the least, for AAA EXIM , Project Integration is not limited to brick and mortar, it is integration of like-minded companies/individuals for a long term association beneficial to all players. AAA EXIM offers the Design Engineering, Project Management, Construction Management packages in totality or individually as per the specific requirements of ourvalued Clients. Their Services are broadly divided into following Categories : Design and execution:- Civil & Structural Clean Rooms HVAC Process Equipment’s Electrical Process Piping Utility Piping Fire system SS equipments and accessories Installation Commissioning Validation Testing Training Operation & Maintenance KEY PERSONNEL Santosh Kumar Mechanical engineer and a Chartered Engineer , a hard core Projects man having more than 20 years rich varied experience on projects with multinational Pharmaceuticals companies, where he was heading the Project Engineering department engaged in planning , design , detailed engineering , coordinating and overall management for setting up new plants . He also visited various industries in various Gulf and African countries. His rich experience encompasses CONCEPTUALIZATION,DESIGN, DETAILED ENGINEERING , OVERALL PROJECT PLANNING & MANAGEMENT , DESIGN , FOLLOW UP AND EFFECTIVE CONTROL ON VARIOUS ASPECTS OF A PROJECT including estimation, ensuring compliance to statutory bodies , planning, detailed engineering, scheduling, inspection, site management, cost control, erection, commissioning and validation documentation of Bulk drugs, Pharmaceutical and l plants and infrastructural facilities including utilities, research facilities and social infrastructure. He is well versed with the requirements of cGMP, WHO, UK MHRA, FDA for Pharmaceutical and Biotech plants including overall requirements for these plants as per various statutory requirements , HVAC / air filtration / clean rooms / aseptic rooms / purified water / Water for injection / pure steam, etc. Also, he has long experience in specifying, design, procurement, inspection, installation and commissioning of equipment for chemical and pharmaceutical industries. Our Key Technical Team V .Gupta : (Director )-HVAC and Clean Room A Surge with more than 35 years of working experience in field of Clean Room And HVAC in India and Abroad. N Chandra shekhar M.Pharma , MBA ( Formulation Process Expert) More than 25 Years of Experience in Pharmaceutical Formulations worked with renowned companies like, DRL, B.E and GSK in India and Abroad. Sudhakar Babu G ( Production of AHU, Clean Air Equipments and Clean Room Modular Partitions ) More than 25 Years of Experience in Fabrication of Clean Air Equipments, AHU and Clean room Panels. Shiva Shanth Kumar ( Sales and Marketing) More than 20 Years of Experience in Sales and Marketing of HVAC and Clean Room Filed. Venkatesh F K ( Director –Projects) More than 21 Years of Experience Installation of HVAC and Clean Room Projects. Graduate Mechanical Engineer from Bangalore University . p { text-align: justify !important; font-size: 16px !important; margin: 10px 10px 10px 10px !important; }
+
+IMAGES:
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/logo.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/top-3.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/slider2-1024x571.png | ALT: 
+
+
+================================================================================
+PAGE: windows.html
+TITLE: Windows
+================================================================================
+
+TEXT CONTENT:
+Our standard cleanroom window is 1000x1000mm tempered safety glass wrapped in anodized aluminum frames and 100mm radius corners. These are pre-manufactured in our modular wall panels before arriving to your facility. An excellent feature is that the double pane window can be utilized for return air chases as well as an aesthetically appealing look. Custom cleanroom window sizes, colors, and materials are available upon request. p { text-align: justify !important; font-size: 16px !important; margin: 10px 10px 10px 10px !important; }
+
+IMAGES:
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/logo.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/top-3.png | ALT: 
+- SRC: https://aaaeximglobal.com/wp-content/uploads/2023/04/window.jpg | ALT: 
+
+
